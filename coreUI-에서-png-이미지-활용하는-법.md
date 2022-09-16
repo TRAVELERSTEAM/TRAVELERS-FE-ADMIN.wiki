@@ -22,3 +22,6 @@
 # 4️⃣ 최종 해결 방법
 
 - `<CICON>` 컴포넌트를 지우고 `<CIMAGE>` 컴포넌트로 대체하여 `png` 형식의 로고를 잘 출력해 냄.
+```js
+<CImage fluid src={logo} width={180} />
+```
