@@ -5,9 +5,6 @@
 - [트러블 슈팅 템플릿](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85-%ED%85%9C%ED%94%8C%EB%A6%BF)
 
 
-## 📆 스케줄러
-- [09/14 ~ 09/15](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/09-14-~-09-15)
-
 ## 🐞 트러블 슈팅
 - [ESLint, Prettier CRLF LF 충돌](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/ESLint,-Prettier-CRLF-LF-%EC%B6%A9%EB%8F%8C)
 - [coreUI에서 png 이미지 사용](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/coreUI-%EC%97%90%EC%84%9C-png-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%AC%EC%9A%A9)
