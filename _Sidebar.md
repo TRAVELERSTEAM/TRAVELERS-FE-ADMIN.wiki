@@ -6,7 +6,7 @@
 
 
 ## 📆 스케줄러
-- [09/14 ~ 09/15](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/09-15)
+- [09/14 ~ 09/15](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/09-14-~-09-15)
 
 ## 🐞 트러블 슈팅
 - [ESLint, Prettier CRLF LF 충돌](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/ESLint,-Prettier-CRLF-LF-%EC%B6%A9%EB%8F%8C)
