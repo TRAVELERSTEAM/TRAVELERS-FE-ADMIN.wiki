@@ -25,3 +25,8 @@
 ```js
 <CImage fluid src={logo} width={180} />
 ```
+
+
+# 5️⃣ 도움을 준 참고자료
+
+- https://coreui.io/react/docs/components/image/
