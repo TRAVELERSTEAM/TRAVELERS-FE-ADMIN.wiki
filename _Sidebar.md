@@ -11,7 +11,7 @@
 ## 🐞 트러블 슈팅
 - [ESLint, Prettier CRLF LF 충돌](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/ESLint,-Prettier-CRLF-LF-%EC%B6%A9%EB%8F%8C)
 - [coreUI에서 png 이미지 사용](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/coreUI-%EC%97%90%EC%84%9C-png-%EC%9D%B4%EB%AF%B8%EC%A7%80-%EC%82%AC%EC%9A%A9)
-- [함수 컴포넌트 ref 전달](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/%ED%95%A8%EC%88%98-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-ref-%EC%A0%84%EB%8B%AC)
+- [함수 컴포넌트에 ref 전달](https://github.com/TRAVELERSTEAM/TRAVELERS-FE-ADMIN/wiki/%ED%95%A8%EC%88%98-%EC%BB%B4%ED%8F%AC%EB%84%8C%ED%8A%B8%EC%97%90-ref-%EC%A0%84%EB%8B%AC)
 
 
 ## 🌎 배포
